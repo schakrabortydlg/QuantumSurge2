@@ -1,0 +1,1 @@
+export function SiteFooter() { return <footer className="border-t border-slate-700 py-8 text-sm text-slate-400"><div className="page-wrap flex flex-col justify-between gap-3 sm:flex-row"><p>© 2026 Quantum Surge. Independent Security+ preparation.</p><p>Progress is not a guarantee of certification or employment.</p></div></footer>; }

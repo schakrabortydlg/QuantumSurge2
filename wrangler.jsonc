@@ -1,0 +1,12 @@
+{
+  "name": "us",
+  "main": ".open-next/worker.js", // Change this line back to .open-next/worker.js
+  "compatibility_date": "2025-03-25",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": ".open-next/assets", // Change this back too
+    "binding": "ASSETS"
+  }
+}

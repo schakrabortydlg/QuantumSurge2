@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { Logo } from "./brand";
+export function SiteHeader() { return <header className="border-b border-slate-700/70 bg-slate-950/75 backdrop-blur"><div className="page-wrap flex min-h-16 items-center justify-between gap-4"><Logo/><nav aria-label="Main navigation" className="hidden items-center gap-6 text-sm text-slate-200 md:flex"><Link href="/program">Program</Link><Link href="/how-it-works">How it works</Link><Link href="/veterans">For veterans</Link><Link href="/faq">FAQ</Link></nav><div className="flex gap-2"><Link className="button-secondary !min-h-9 !px-3 text-sm" href="/login">Sign in</Link><Link className="button-primary !min-h-9 !px-3 text-sm" href="/signup">Start learning</Link></div></div></header>; }

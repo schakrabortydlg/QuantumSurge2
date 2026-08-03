@@ -1,0 +1,22 @@
+export type Domain = { id: string; title: string; weight: number; color: string };
+export const domains: Domain[] = [
+  { id: "general", title: "General Security Concepts", weight: 12, color: "#7dd3fc" },
+  { id: "threats", title: "Threats, Vulnerabilities, and Mitigations", weight: 22, color: "#c4b5fd" },
+  { id: "architecture", title: "Security Architecture", weight: 18, color: "#5eead4" },
+  { id: "operations", title: "Security Operations", weight: 28, color: "#fbbf24" },
+  { id: "program", title: "Security Program Management and Oversight", weight: 20, color: "#fda4af" },
+];
+
+export const lessons = [
+  { id: "security-controls", title: "Security controls: choosing the right layer", objective: "1.1", domain: "general", minutes: 18, summary: "Recognize technical, operational, managerial, and physical controls in everyday systems.", sections: ["Controls reduce risk in different ways. A badge reader is physical; a review process is operational.", "Start with the outcome you want, then select preventive, detective, corrective, deterrent, compensating, or directive controls.", "Mini-scenario: A team adds MFA after account-takeover attempts. MFA is a preventive technical control."] },
+  { id: "incident-signals", title: "Finding signals in security operations", objective: "4.1", domain: "operations", minutes: 22, summary: "Separate useful indicators from noise and choose a calm first response.", sections: ["An indicator is a clue, not a conclusion. Context turns a login alert into a useful signal.", "Triage asks: What happened? How broad is the impact? What evidence should we preserve?", "Mini-scenario: A new geographic login may be travel, a VPN, or compromise. Verify before escalation."] },
+  { id: "secure-design", title: "Secure design for real teams", objective: "3.2", domain: "architecture", minutes: 20, summary: "Use segmentation, resilience, and least privilege to make systems safer.", sections: ["Architecture is how systems are arranged so a problem stays manageable.", "Segmentation limits lateral movement. Least privilege limits what a compromised account can do.", "Mini-scenario: Put a public web service behind a reverse proxy and isolate its database access."] },
+];
+
+export const diagnosticQuestions = [
+  { id: "q1", domain: "general", objective: "1.1", difficulty: "Foundational", question: "Which control best prevents unauthorized entry to a locked network closet?", answers: ["A visitor log", "A keyed door lock", "A weekly review", "A security camera"], correct: 1, explanation: "A keyed door lock physically prevents entry. The other options can deter, record, or detect access." },
+  { id: "q2", domain: "threats", objective: "2.2", difficulty: "Foundational", question: "A public file-share link is left open to anyone with the URL. What is the most direct concern?", answers: ["An exposed attack surface", "A cryptographic collision", "A redundant backup", "A change freeze"], correct: 0, explanation: "The externally reachable share increases the system's attack surface and may expose data." },
+  { id: "q3", domain: "architecture", objective: "3.2", difficulty: "Application", question: "Which design most limits damage if a web server is compromised?", answers: ["A shared administrator account", "A flat network", "Network segmentation and least-privilege access", "More desktop shortcuts"], correct: 2, explanation: "Segmentation limits reachable systems and least privilege limits the compromised server's permissions." },
+  { id: "q4", domain: "operations", objective: "4.1", difficulty: "Application", question: "An alert reports logins from a new country for one employee. What is the best first step?", answers: ["Delete all account data", "Verify the alert context and preserve relevant evidence", "Publish the employee's password", "Ignore all future alerts"], correct: 1, explanation: "Validate the signal in context and preserve evidence before deciding whether to escalate or contain." },
+  { id: "q5", domain: "program", objective: "5.1", difficulty: "Foundational", question: "What is the main purpose of a security policy?", answers: ["To define approved expectations and decision boundaries", "To replace technical controls", "To guarantee certification", "To hide risks from leaders"], correct: 0, explanation: "Policies communicate management-approved expectations; they guide controls and decisions but do not replace them." },
+];

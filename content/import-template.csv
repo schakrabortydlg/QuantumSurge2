@@ -1,0 +1,3 @@
+type,slug,title,objective_codes,status,estimated_minutes,summary,prompt,options,correct_answer,explanation
+lesson,example-security-controls,Security controls in practice,1.1,draft,18,"Original team-authored summary",,,,
+question,,"A team needs to prevent unauthorized entry. Which option helps most?",1.1,draft,,,"[\"A visitor log\",\"A keyed door\"]","A keyed door","Original team-authored explanation"

@@ -1,0 +1,32 @@
+{
+  "name": "quantum-surge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "16.2.12",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "^1.20.2",
+    "@types/node": "22.13.14",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "autoprefixer": "10.4.21",
+    "esbuild": "^0.28.1",
+    "postcss": "8.5.3",
+    "sharp": "^0.35.3",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.8.2",
+    "vitest": "3.1.1",
+    "workerd": "^1.20260801.1",
+    "wrangler": "^4.118.0"
+  }
+}

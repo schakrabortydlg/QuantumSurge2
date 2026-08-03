@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#edf4ff; --muted:#aab8d3; --surface:#101b35; --panel:#152244; --line:#30456f; --mint:#44e5b3; --blue:#5b8cff; --amber:#f3b75b; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:#091225; color:var(--ink); font-family: Arial, Helvetica, sans-serif; }
+a { color:inherit; text-decoration:none; }
+button, input, select, textarea { font:inherit; }
+button, a, input, select, textarea { outline-offset:3px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline:3px solid #f5d680; }
+.grid-glow { background-image: radial-gradient(circle at 20% 0%, rgba(91,140,255,.27), transparent 29rem), linear-gradient(rgba(94,128,183,.08) 1px, transparent 1px),linear-gradient(90deg,rgba(94,128,183,.08) 1px,transparent 1px); background-size:auto, 42px 42px,42px 42px; }
+.card { @apply rounded-2xl border border-slate-600/70 bg-slate-900/70 p-5 shadow-xl shadow-slate-950/15; }
+.eyebrow { @apply text-xs font-bold uppercase tracking-[.16em] text-emerald-300; }
+.button { @apply inline-flex min-h-11 items-center justify-center rounded-lg px-4 font-semibold transition hover:-translate-y-0.5 hover:brightness-110; }
+.button-primary { @apply button bg-emerald-400 text-slate-950; }
+.button-secondary { @apply button border border-slate-500 bg-slate-800 text-slate-100; }
+.page-wrap { @apply mx-auto max-w-7xl px-5 sm:px-8; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior:auto !important; } }
